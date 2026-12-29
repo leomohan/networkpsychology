@@ -1,68 +1,26 @@
-# Network Psychology Assessment
+# Network Psychology Profile
 
-An interactive assessment tool for exploring network psychology and related concepts.
+A free self-reflection tool from the book *Network Psychology: How Digital Infrastructure Shapes Human Behavior and Productivity in Remote Work* by Mohan Krishnamurthy (Leomohan Publications).
 
-## Overview
+**Open it:** https://leomohan.github.io/networkpsychology/assessment.html
 
-This project provides an assessment interface for evaluating and understanding psychological aspects of networks and networked systems.
+## What it does
 
-## Live Site
+Twelve statements in four areas, answered from Never (1) to Always (5):
 
-Visit: https://leomohan.github.io/networkpsychology/
+| Area | A high score means | Scoring |
+|---|---|---|
+| Latency Tolerance | You stay calm when a call is slow | reversed |
+| Bandwidth Confidence | You trust your connection | reversed |
+| Meeting Participation | You take part whatever the line is like | reversed |
+| Work Style Adaptation | You have good ways to work around a weak line | as answered |
 
-## Features
+Each score is the average of three answers multiplied by 20, so it runs from 20 to 100. **A higher score is always better**, as in Appendix A of the book. The suggestions follow the two lowest scores.
 
-- Interactive assessment interface
-- Evaluation and scoring
-- Psychology-based network analysis
+## Please note
 
-## Technologies Used
+The tool has not been scientifically validated. It is not a diagnosis and should not be used to assess employees. Answers stay in the browser. Scores are saved on the device only if the user chooses to.
 
-- HTML5
-- CSS3
-- JavaScript
+## Run it locally
 
-## Getting Started
-
-### Prerequisites
-
-- A modern web browser
-- No additional dependencies required
-
-### Local Development
-
-```bash
-# Clone the repository
-git clone https://github.com/leomohan/networkpsychology.git
-cd networkpsychology
-
-# Open in your browser
-open assessment.html
-# or
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000/assessment.html`
-
-## Project Structure
-
-```
-.
-├── assessment.html   # Main assessment page
-└── [assets/]         # Supporting files
-```
-
-## How to Use
-
-1. Open the assessment.html file
-2. Follow the on-screen instructions
-3. Complete the assessment questionnaire
-4. View your results and analysis
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit issues and pull requests.
-
-## License
-
-*Add license information*
+Open `assessment.html` in any modern browser. It is one file with no dependencies. `index.html` only forwards to it.
